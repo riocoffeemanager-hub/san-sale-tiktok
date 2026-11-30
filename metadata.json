@@ -1,0 +1,8 @@
+{
+  "name": "ChốtNhanh Live",
+  "description": "Ứng dụng săn quà sale livestream TikTok thời gian thực: tự động nhận diện quà tặng, đối chiếu giá thực tế chống giá ảo, mặc định chốt nhanh COD và mã hóa bảo mật tài khoản AES-256.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
